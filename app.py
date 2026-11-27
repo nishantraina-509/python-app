@@ -4,7 +4,7 @@ import os
 app = Flask(__name__)
 version = os.environ.get('APP_VERSION', '2.0.0')
 
-# Sample restaurant menu data (kept server-side so single-file app remains self-contained)
+# Sampladsadddae restaurant menu data (kept server-side so single-file app remains self-contained)
 MENU = [
     {
         "id": 1,
